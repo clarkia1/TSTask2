@@ -1,0 +1,64 @@
+{
+  "types": [
+    {
+      "name": "Spec Document"
+    },
+    {
+      "name": "Spec Chapter"
+    },
+    {
+      "name": "Spec Informational Text"
+    },
+    {
+      "name": "Spec Term"
+    },
+    {
+      "name": "Spec Reference"
+    },
+    {
+      "name": "Functional Requirement"
+    },
+    {
+      "name": "Performance Requirement"
+    },
+    {
+      "name": "Architecture Requirement"
+    },
+    {
+      "name": "Constraint"
+    }
+  ],
+  "items": [
+    {
+      "title": "3GPP_TS_38_211_i70",
+      "type": "Spec Document",
+      "fields": {
+        "doc_id": "38.211",
+        "source_url": "https://.../38211-i70.zip",
+        "last_updated": "2025-10-07T00:00:00Z"
+      },
+      "children": [
+        {
+          "title": "1 Scope",
+          "type": "Spec Chapter",
+          "fields": {
+            "section": "1 Scope",
+            "content": "<p>...</p>"
+          },
+          "children": [
+            {
+              "title": "UE shall support ...",
+              "type": "Functional Requirement",
+              "fields": {
+                "content": "UE shall support ...",
+                "category": "functional_req",
+                "section": "1 Scope"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

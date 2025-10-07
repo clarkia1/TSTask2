@@ -1,0 +1,5 @@
+https://www.3gpp.org/ftp/Specs/archive/38_series/38.101-1/38101-1-ia0.zip
+https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-i70.zip
+https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-i70.zip
+https://www.3gpp.org/ftp/Specs/archive/38_series/38.304/38304-i40.zip
+https://www.3gpp.org/ftp/Specs/archive/38_series/38.306/38306-i60.zip

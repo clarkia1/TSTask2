@@ -1,0 +1,26 @@
+# Editable configuration for Trace.Space ingestion
+types:
+  spec_document: "Spec Document"
+  spec_chapter: "Spec Chapter"
+  informational: "Spec Informational Text"
+  term: "Spec Term"
+  reference: "Spec Reference"
+  functional_req: "Functional Requirement"
+  performance_req: "Performance Requirement"
+  architecture_req: "Architecture Requirement"
+  constraint: "Constraint"
+
+fields:
+  # Generic field names you can map onto your instance's Types
+  title: "title"
+  content: "content"
+  category: "category"
+  doc_id: "doc_id"
+  section: "section"
+  source_url: "source_url"
+  last_updated: "last_updated"
+
+api:
+  base_env: "TRACE_BASE_URL"
+  token_env: "TRACE_API_TOKEN"
+  verify_ssl: true
